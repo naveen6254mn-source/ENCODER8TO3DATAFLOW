@@ -58,10 +58,12 @@ endmodule
 
 **RTL LOGIC FOR Encoder 8 To 3 in Dataflow Modelling**
 
+
 <img width="1919" height="1198" alt="image" src="https://github.com/user-attachments/assets/11eec4c2-597f-4dd1-a7ba-969e673ddfdc" />
 
 
 **TIMING DIGRAMS FOR Encoder 8 To 3 in Dataflow Modelling**
+
 
 <img width="1880" height="1013" alt="image" src="https://github.com/user-attachments/assets/ddae9dd7-842e-4f86-9995-5ec2dde09afb" />
 
